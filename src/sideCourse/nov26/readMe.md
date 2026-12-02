@@ -31,8 +31,8 @@ Solaris        CentOS, Kali Linux, Android
 - cd documents --- go to documents folder
 
 
-home dir --- ~
-root dir --- the top of everything --- /
+home dir --- ~ ---- cd ~
+root dir --- the top of everything --- / --- cd /
 
 
 editor
