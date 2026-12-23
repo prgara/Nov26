@@ -36,3 +36,12 @@ Type of inheritance
 - Multilevel -- A chain
 - Hierarchical -- one parent & multiple child
 - Multiple -- one child, multiple parents
+
+
+**Topic for PPT**
+
+- JVM
+- Garbage collection
+- SOLID principles
+- Serialization/desrialization
+
